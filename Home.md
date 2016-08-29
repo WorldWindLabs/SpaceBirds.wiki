@@ -1,4 +1,3 @@
-{:.center}
 <a href="http://worldwind.arc.nasa.gov/spacebirds/"><img src="https://github.com/NASAWorldWindResearch/SpaceBirds/blob/master/spacebirdsheader.png" alt="Click to begin" align="center" /></a>
 
 ##Video Tutorial:
@@ -89,6 +88,3 @@ The Slider at the bottom of the screen allows you to change the date and time to
 
 **Acknowledgements:** Benjamin Chang, Gabriel Militão, Khaled Sharif
 
-.center {
-  text-align: center;
-}
