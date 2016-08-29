@@ -6,8 +6,7 @@
 
 ##Video Tutorial: 
 <p align="center">
-[![SpaceBirds video tutorial](https://img.youtube.com/vi/ojp8Tqf2j0k/0.jpg)](https://www.youtube.com/watch?v=ojp8Tqf2j0k)
-
+<a href="https://www.youtube.com/watch?v=ojp8Tqf2j0k"><img src="https://img.youtube.com/vi/ojp8Tqf2j0k/0.jpg" alt="SpaceBirds video tutorial"/></a>
 </p>
 
 ##SpaceBirds: The World of Satellites at your Fingertips
