@@ -1,7 +1,9 @@
-<center><a href="http://worldwind.arc.nasa.gov/spacebirds/"><img src="https://github.com/NASAWorldWindResearch/SpaceBirds/blob/master/spacebirdsheader.png" alt="Click to begin" align="center" /></a></center>
+{:.center}
+<a href="http://worldwind.arc.nasa.gov/spacebirds/"><img src="https://github.com/NASAWorldWindResearch/SpaceBirds/blob/master/spacebirdsheader.png" alt="Click to begin" align="center" /></a>
 
-##Video Tutorial: 
-<center>[![SpaceBirds video tutorial](https://img.youtube.com/vi/ojp8Tqf2j0k/0.jpg)](https://www.youtube.com/watch?v=ojp8Tqf2j0k)</center>
+##Video Tutorial:
+{:.center} 
+[![SpaceBirds video tutorial](https://img.youtube.com/vi/ojp8Tqf2j0k/0.jpg)](https://www.youtube.com/watch?v=ojp8Tqf2j0k)
 
 ##SpaceBirds: The World of Satellites at your Fingertips
 
@@ -86,3 +88,7 @@ The Slider at the bottom of the screen allows you to change the date and time to
 **Developers:** Farah Salah, Enika Biswas, Nidhi Jain, Jenipher Gonzalez, Nancy Hernandez
 
 **Acknowledgements:** Benjamin Chang, Gabriel Militão, Khaled Sharif
+
+.center {
+  text-align: center;
+}
