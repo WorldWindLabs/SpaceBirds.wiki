@@ -37,14 +37,33 @@ The app will offer fun and exciting visual interactivity, by providing 3D models
 
 The application is still in its alpha stage as it still contains some bugs and is lacking some features we plan to incorporate.
 
+<p align="center">
+<img src="http://i.imgur.com/MSHkL2G.png" alt="All payloads and rocket bodies"/>
+</p>
+
+<p align="center">
+<img src="http://i.imgur.com/mAEFR8q.png" alt="International Space Station"/>
+</p>
+
+<p align="center">
+<img src="http://i.imgur.com/y5GUXC5.jpg" alt="Hubble Space Telescope groundtrack"/>
+</p>
+
+<p align="center">
+<img src="http://i.imgur.com/iVOPajp.png" alt="Geosynchronous and navigation satellites"/>
+</p>
+
 ![image](https://cloud.githubusercontent.com/assets/19692086/18044330/2fc07996-6d82-11e6-8d3e-2b8e084fab7b.png)
 
 ![image](https://cloud.githubusercontent.com/assets/19692086/18044175/534d5db2-6d81-11e6-9e09-e1931e266171.png)
 
+<p align="center">
 <img src="http://i.imgur.com/KhmyPZ1.png"/>
+</p>
 
+<p align="center">
 <img src="http://i.imgur.com/trhnhue.png"/>
-
+</p>
 
 ##Application Walk-Through:
 
@@ -86,7 +105,7 @@ The Slider at the bottom of the screen allows you to change the date and time to
 
 **Organization:** NASA Ames Research Center (PX)
 
-**Manager:** Patrick Hogan, Yann Voumard
+**Tutor:** Yann Voumard
 
 **Authors:** Miguel Del Castillo, Bert Stewart, Julija Semenenko
 
